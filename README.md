@@ -14,3 +14,28 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I’m a software developer passionate about building clean, efficient, and scalable applications. I love exploring new technologies and improving my coding skills every day.
+
+---
+
+## 🔭 I’m currently working on
+- Web development projects using **HTML, CSS, JavaScript/Typescript, React**
+- Backend APIs with **Ruby on rails & javascript**
+- Learning **Ruby on rails**
+
+---
+
+## 🌱 I’m learning
+- Ruby programming language
+- Advanced web performance optimization
+- web accessibility for reaching users
+
+---
+
+## 💻 Skills
+- **Languages:** Typescript(Javascript), HTML, CSS  
+- **Frameworks:** React, Ruby on rails  
+- **Tools & Platforms:** Git, GitHub, VS Code  
+
+---
