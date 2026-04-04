@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **mohammed-ali-osman/mohammed-ali-osman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -15,27 +13,29 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I’m a software developer passionate about building clean, efficient, and scalable applications. I love exploring new technologies and improving my coding skills every day.
+## Overview
+
+Hi there,  
+
+I'm a software developer passionate about building clean, efficient, and scalable applications. I love exploring new technologies and improving my coding skills every day.
 
 ---
 
-## 🔭 I’m currently working on
+## Currently working on
 - Web development projects using **HTML, CSS, JavaScript/Typescript, React**
 - Backend APIs with **Ruby on rails & javascript**
 - Learning **Ruby on rails**
 
 ---
 
-## 🌱 I’m learning
+## Learning
 - Ruby programming language
 - Advanced web performance optimization
 - web accessibility for reaching users
 
 ---
 
-## 💻 Skills
+## Skills
 - **Languages:** Typescript(Javascript), HTML, CSS  
 - **Frameworks:** React, Ruby on rails  
 - **Tools & Platforms:** Git, GitHub, VS Code  
-
----
